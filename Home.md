@@ -5,7 +5,7 @@ QGIS 3.10을 사용 시에는 파일경로와 파일명은 모두 영문 또는 
 # 2. Plugin 설치(GRM은 별도 설치 필요) 
 1. QGIS 플러그인--> 설정으로 이동 추가 버튼으로 저장소를 추가하여 넣음
 
-   저장소 URL 경로는 다음과 같음 https://raw.githubusercontent.com/floodmodel/repository/master/plugins.xml
+   저장소 URL 경로는 다음과 같음 https://raw.githubusercontent.com/floodmodel/Plugin_repository_QGIS3.10/main/plugins.xml
 
    ![](https://github.com/floodmodel/CellValueEdit/blob/master/Add_URL.png)
 
