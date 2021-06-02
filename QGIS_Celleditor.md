@@ -1,1 +1,1 @@
-#1. 메뉴얼 
+# 1. QGIS_Celleditor 메뉴얼
