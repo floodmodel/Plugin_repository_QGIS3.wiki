@@ -7,7 +7,7 @@ QGIS 3.10을 사용 시에는 파일경로와 파일명은 모두 영문 또는 
 
    저장소 URL 경로는 다음과 같음 https://raw.githubusercontent.com/floodmodel/Plugin_repository_QGIS3.10/main/plugins.xml
 
-   ![](https://github.com/floodmodel/Plugin_repository_QGIS3.10/image/QGIS_Plugin_connect.png)
+   ![](https://github.com/floodmodel/Plugin_repository_QGIS3.10/blob/main/image/QGIS_Plugin_connect.png)
 
    추가후 모든 저장소 다시 불러오기 버튼을 눌러 플러그인을 다시 Reload 후 설치되 플러그인 목록에서 DEM CELL EDIT 플러그인을 
    선택 설치
