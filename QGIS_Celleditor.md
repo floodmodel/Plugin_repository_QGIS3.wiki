@@ -1,2 +1,2 @@
-# 1. QGIS_Celleditor 메뉴얼
-https://docs.google.com/document/d/1kjlYRlOHsxbtPaK8wcQdRCB38xEOaQwOg2d6xIccoyA/edit
+# 1. QGIS_Celleditor 매뉴얼
+https://docs.google.com/document/d/1qqCI62CYUiQJUJ0hulLypNHM-RwGP6Nuv1gvxoHPhew/edit
