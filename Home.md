@@ -1,7 +1,7 @@
 # 1. QGIS 설치
-QGIS 3.10을 사용 시에는 파일경로와 파일명은 모두 영문 또는 숫자를 사용해야 합니다. <br/>
-OS 운영체제 기준은 Windows10을 기준으로 합니다. <br/>
-(Windows 10, 64 bit OS에서 64bit QGIS 3.10.xx 버전 설치를 권장함.)
+* QGIS 3.10을 사용 시에는 파일경로와 파일명은 모두 영문 또는 숫자를 사용해야 합니다. <br/>
+* OS 운영체제 기준은 Windows10을 기준으로 합니다. <br/>
+  (Windows 10, 64 bit OS에서 64bit QGIS 3.10.xx 버전 설치를 권장함.)
 
 # 2. Plugin 설치
 GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으로 플러그인 설치가 가능합니다. <br/>
