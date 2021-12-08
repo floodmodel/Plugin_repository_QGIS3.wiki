@@ -1,13 +1,25 @@
 # 1. QGIS 설치
-QGIS 3.10을 사용 시에는 파일경로와 파일명은 모두 영문 또는 숫자를 사용하여야 한다. OS 운영체제 기준은 Windows10을 기준으로 한다.
+QGIS 3.10을 사용 시에는 파일경로와 파일명은 모두 영문 또는 숫자를 사용해야 합니다. OS 운영체제 기준은 Windows10을 기준으로 합니다.<br/>
 (Windows 10, 64 bit OS에서 64bit QGIS 3.10.xx 버전 설치를 권장함.)
 
-# 2. Plugin 설치(GRM은 별도 설치 필요) 
-1. QGIS 플러그인--> 설정으로 이동 추가 버튼으로 저장소를 추가하여 넣음
+# 2. Plugin 설치
+GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으로 플러그인 설치가 가능합니다. <br/>
 
-   저장소 URL 경로는 다음과 같음 https://raw.githubusercontent.com/floodmodel/Plugin_repository_QGIS3.10/main/plugins.xml
+## 저장소 방식 설치
+1. QGIS 상단 메뉴에서 [플러그인]-[플러그인 관리 및 설치]-[설정]으로 이동 후 추가 버튼을 누릅니다.
+2. 이름을 작성 후 URL에 아래 경로를 입력합니다. <br/>
+   https://raw.githubusercontent.com/floodmodel/Plugin_repository_QGIS3.10/main/plugins.xml
 
    ![](https://github.com/floodmodel/Plugin_repository_QGIS3.10/blob/main/image/QGIS_Plugin_connect.png)
 
-   추가후 모든 저장소 다시 불러오기 버튼을 눌러 플러그인을 다시 Reload 후 설치되 플러그인 목록에서 DEM CELL EDIT 플러그인을 
-   선택 설치
+3. [확인] 버튼을 누른 후 [모든 저장소 다시 불러오기] 버튼을 눌러 플러그인을 저장소를 Reload 합니다.
+4. [설치됨]으로 이동 후 검색 창에 원하는 플러그인의 이름을 검색하고 플러그인을 선택하여 다운로드를 진행합니다.
+
+## ZIP 방식 설치
+1. https://github.com/floodmodel/Plugin_repository_QGIS3.10 에서 원하는 플러그인의 ZIP을 다운로드 받습니다.
+   (ZIP은 각 폴더 안에서 가장 최신 날짜의 파일을 다운로드 받으면 됩니다.)
+2. QGIS 상단 메뉴에서 [플러그인]-[플러그인 관리 및 설치]-[ZIP 파일에서 설치]로 이동 후 "ZIP 파일" 경로에 다운로드 받은 플러그인 ZIP의 경로를 입력합니다.
+
+   ![](https://github.com/floodmodel/Plugin_repository_QGIS3.10/blob/main/image/download_as_zip.PNG)
+
+3. [플러그인 설치] 버튼을 눌러 플러그인 설치를 진행합니다. 
