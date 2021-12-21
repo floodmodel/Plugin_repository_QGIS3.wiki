@@ -1,4 +1,4 @@
-## GGIS_GRM 다운로드
+## QGIS_GRM 다운로드
 https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_GRM
 
 
