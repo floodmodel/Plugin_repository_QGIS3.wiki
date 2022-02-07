@@ -4,7 +4,7 @@ https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Celledit
 ## QGIS_Celleditor 매뉴얼
 https://docs.google.com/document/d/1qqCI62CYUiQJUJ0hulLypNHM-RwGP6Nuv1gvxoHPhew/edit
 
-## Drainge Tool 교육동영상 및 Data
+## Celleditor 교육동영상 및 Data
 * 동영상 : https://www.youtube.com/watch?v=iC3Qa9iwcus&t=62s </br>
 * Sample Data : 
 * 위 동영상은 QGIS3.8용 plug-in을 이용한 것입니다.
