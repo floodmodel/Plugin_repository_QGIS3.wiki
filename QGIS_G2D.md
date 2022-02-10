@@ -14,4 +14,4 @@ https://docs.google.com/document/d/1ItO6w3LID_roIJlooyHN2MGdPJ9pEZmzoqe1j-GAZQ0/
 ## G2D Core 자료
 * G2D의 Engine 부분은 C++로 작성되었으며, [**floodmodel/G2D**](https://github.com/floodmodel/G2D)에서 관리되고 있다.
 * 메뉴얼 :  [**[Link]**](https://github.com/floodmodel/G2D/blob/master/DownloadStableVersion/G2Dv2020_manual_20210728_Korean.pdf)
-* 메뉴얼에서 사용된 Sample Data 및 결과 파일 : [**[Link]**](https://github.com/floodmodel/G2D/tree/master/DownloadStableVersion)
+* 메뉴얼에서 사용된 Sample Data 및 결과 Zip 파일 : [**[Link]**](https://github.com/floodmodel/G2D/blob/master/DownloadStableVersion/SampleData.zip)
