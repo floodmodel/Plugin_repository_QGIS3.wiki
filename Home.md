@@ -17,7 +17,7 @@ GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으�
 4. [설치됨]으로 이동 후 검색 창에 원하는 플러그인의 이름을 검색하고 플러그인을 선택하여 다운로드를 진행합니다.
 
 ## ZIP 방식 설치
-1. https://github.com/floodmodel/Plugin_repository_QGIS3.10 에서 원하는 플러그인의 ZIP을 다운로드 받습니다.
+1. 다음 링크에서 원하는 플러그인의 ZIP을 다운로드 받습니다.[**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3.10) 
    (ZIP은 각 폴더 안에서 가장 최신 날짜의 파일을 다운로드 받으면 됩니다.)
 2. QGIS 상단 메뉴에서 [플러그인]-[플러그인 관리 및 설치]-[ZIP 파일에서 설치]로 이동 후 "ZIP 파일" 경로에 다운로드 받은 플러그인 ZIP의 경로를 입력합니다.
 
@@ -26,14 +26,8 @@ GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으�
 3. [플러그인 설치] 버튼을 눌러 플러그인 설치를 진행합니다. 
 
 ## 다운로드 
-- QGIS plug-in : GRM <br/>
-  https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_GRM 에서 Zip 다운로드
+- QGIS plug-in : GRM   ---  [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_GRM)에서 Zip 다운로드<br/>
+- QGIS plug-in : G2D  ---  [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D) 에서 Zip 다운로드<br/>
+- QGIS plug-in : Drainage  ---  [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Drainage) 에서 Zip 다운로드 <br/>
+- QGIS plug-in : Cell editor  --- [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Celleditor) 에서 Zip 다운로드<br/>
 
-- QGIS plug-in : G2D <br/>
-  https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D 에서 Zip 다운로드
-
-- QGIS plug-in : Drainage <br/>
-  https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Drainage 에서 Zip 다운로드
-
-- QGIS plug-in : Cell editor <br/>
-  https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Celleditor 에서 Zip 다운로드 
