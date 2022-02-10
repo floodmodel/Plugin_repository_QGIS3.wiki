@@ -2,7 +2,7 @@
 https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_G2D
 
 ## QGIS_G2D 매뉴얼
-https://docs.google.com/document/d/1ItO6w3LID_roIJlooyHN2MGdPJ9pEZmzoqe1j-GAZQ0/edit
+* 매뉴얼 : [**[QGIS_G2D 매뉴얼 보기]**](https://docs.google.com/document/d/1ItO6w3LID_roIJlooyHN2MGdPJ9pEZmzoqe1j-GAZQ0/edit)
 
 ## QGIS_G2D 교육동영상 및 Data
 * 동영상 : [**[동영상 LINK]**](https://www.youtube.com/watch?v=lnXc0Z8PRyY) </br>
