@@ -35,5 +35,6 @@ GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으�
 ## QGIS 관련사이트
 * QGIS 홈페이지 : [**[Link]**](https://qgis.org/ko/site/)
 * QGIS 한글문서(지침서, 교육교재 등) :  [**[Link]**](https://qgis.org/ko/docs/index.html#)
-* QGIS 관련 내용이 잘 정리되어 있는 유병혁님의 국내 개인 블로그 :  [**[GGRS : Geoscience, GIS, & Remote Sensing]**](https://blog.daum.net/geoscience)
+* OSGeo(Open Source GeoSpatial) 한국어지부 : [**[Link]**](https://osgeo-kr.tistory.com/m/category/%EC%98%A4%ED%94%88%20%EC%86%8C%EC%8A%A4%20GIS/QGIS) 
+* QGIS 관련 내용이 잘 정리되어 있는 유병혁님의 개인 블로그 :  [**[GGRS : Geoscience, GIS, & Remote Sensing]**](https://blog.daum.net/geoscience)
 
