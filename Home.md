@@ -8,7 +8,7 @@
 * QGIS 홈페이지 : [**[Link]**](https://qgis.org/ko/site/)
 * QGIS 한글문서(지침서, 교육교재 등) :  [**[Link]**](https://qgis.org/ko/docs/index.html#)
 * OSGeo(Open Source GeoSpatial) 한국어지부 : [**[Link]**](https://osgeo-kr.tistory.com/m/category/%EC%98%A4%ED%94%88%20%EC%86%8C%EC%8A%A4%20GIS/QGIS) 
-* QGIS 기능별 다양한 활용 내용이 잘 정리되어 있는 개인 블로그 :  [**[GGRS : Geoscience, GIS, & Remote Sensing]**](https://blog.daum.net/geoscience)
+* QGIS 기능별 활용 사례가 잘 정리되어 있는 블로그 :  [**[GGRS : Geoscience, GIS, & Remote Sensing]**](https://blog.daum.net/geoscience)
 * QGIS 오프라인 교육 :  [**[LX 공간정보아카네미]**](https://lxsiedu.or.kr/)
 
 # 3. Plugin 설치
