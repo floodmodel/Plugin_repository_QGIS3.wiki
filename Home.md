@@ -3,7 +3,15 @@
 * OS 운영체제 기준은 Windows10을 기준으로 합니다. <br/>
   (Windows 10, 64 bit OS에서 64bit [**QGIS 3.10.xx 버전**](https://qgis.org/downloads/) 설치를 권장함.)
 
-# 2. Plugin 설치
+
+# 2. QGIS 관련사이트
+* QGIS 홈페이지 : [**[Link]**](https://qgis.org/ko/site/)
+* QGIS 한글문서(지침서, 교육교재 등) :  [**[Link]**](https://qgis.org/ko/docs/index.html#)
+* OSGeo(Open Source GeoSpatial) 한국어지부 : [**[Link]**](https://osgeo-kr.tistory.com/m/category/%EC%98%A4%ED%94%88%20%EC%86%8C%EC%8A%A4%20GIS/QGIS) 
+* QGIS 기능별 다양한 활용 내용이 잘 정리되어 있는 개인 블로그 :  [**[GGRS : Geoscience, GIS, & Remote Sensing]**](https://blog.daum.net/geoscience)
+* QGIS 오프라인 교육 :  [**[LX 공간정보아카네미]**](https://lxsiedu.or.kr/)
+
+# 3. Plugin 설치
 GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으로 플러그인 설치가 가능합니다. <br/>
 
 ## 저장소 방식 설치
@@ -32,10 +40,5 @@ GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으�
 - QGIS plug-in : Cell editor  --- [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Celleditor) 에서 Zip 다운로드<br/>
 
 
-# 3. QGIS 관련사이트
-* QGIS 홈페이지 : [**[Link]**](https://qgis.org/ko/site/)
-* QGIS 한글문서(지침서, 교육교재 등) :  [**[Link]**](https://qgis.org/ko/docs/index.html#)
-* OSGeo(Open Source GeoSpatial) 한국어지부 : [**[Link]**](https://osgeo-kr.tistory.com/m/category/%EC%98%A4%ED%94%88%20%EC%86%8C%EC%8A%A4%20GIS/QGIS) 
-* QGIS 기능별 다양한 활용 내용이 잘 정리되어 있는 개인 블로그 :  [**[GGRS : Geoscience, GIS, & Remote Sensing]**](https://blog.daum.net/geoscience)
-* QGIS 오프라인 교육 :  [**[LX 공간정보아카네미]**](https://lxsiedu.or.kr/)
+
 
