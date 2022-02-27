@@ -31,3 +31,9 @@ GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으�
 - QGIS plug-in : Drainage  ---  [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Drainage) 에서 Zip 다운로드 <br/>
 - QGIS plug-in : Cell editor  --- [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3.10/tree/main/QGIS_Celleditor) 에서 Zip 다운로드<br/>
 
+
+## QGIS 관련사이트
+* QGIS 홈페이지 : [**[Link]**](https://qgis.org/ko/site/)
+* QGIS 한글문서(지침서, 교육교재 등) :  [**[Link]**](https://qgis.org/ko/docs/index.html#)
+* QGIS 관련 내용이 잘 정리되어 있는 유병혁님의 국내 개인 블로그 :  [**[GGRS : Geoscience, GIS, & Remote Sensing]**](https://blog.daum.net/geoscience)
+
