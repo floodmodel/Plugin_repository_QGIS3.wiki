@@ -5,7 +5,7 @@
 ## QGIS_G2D 매뉴얼
 * 매뉴얼 : [**[QGIS_G2D 매뉴얼 보기]**](https://docs.google.com/document/d/1ItO6w3LID_roIJlooyHN2MGdPJ9pEZmzoqe1j-GAZQ0/edit)
 * 참고자료
-    - KEITI 최종보고서 : [**SRA를 이용한 광역홍수평가 및 예측기술**](https://drive.google.com/drive/folders/1DwuJcytn_vWBan86UkICLy_k9ClobWqJ)
+    - KEITI 최종보고서 : [**SRA를 이용한 광역홍수평가 및 예측기술**](https://drive.google.com/file/d/1jAQf95khYGspZx93uMddYV4GTwDM-hc4/view?usp=sharing)
 
 ## QGIS_G2D 교육동영상 및 Data
 * 동영상 : [**[동영상 LINK]**](https://www.youtube.com/watch?v=lnXc0Z8PRyY) </br>
