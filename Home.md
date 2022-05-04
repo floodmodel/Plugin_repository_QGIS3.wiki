@@ -22,7 +22,7 @@ GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으�
    ![](https://github.com/floodmodel/Plugin_repository_QGIS3.10/blob/main/image/QGIS_Plugin_connect.png)
 
 3. [확인] 버튼을 누른 후 [모든 저장소 다시 불러오기] 버튼을 눌러 플러그인을 저장소를 Reload 합니다.
-4. [설치됨]으로 이동 후 검색 창에 원하는 플러그인의 이름을 검색하고 플러그인을 선택하여 다운로드를 진행합니다.
+4. [설치됨]으로 이동 후 검색 창에 원하는 플러그인의 이름을 검색하고 플러그인을 선택하고 [플러그인 설치]를 눌어 설치는 진행하면 QGIS 상단 플러그인 툴바에 추가됩니다.  
 
 ## ZIP 방식 설치
 1. 다음 링크에서 원하는 플러그인의 ZIP을 다운로드 받습니다.[**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3.10) 
