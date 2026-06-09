@@ -34,8 +34,8 @@ GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으�
 3. [플러그인 설치] 버튼을 눌러 플러그인 설치를 진행합니다. 
 
 ## 다운로드 
-- QGIS plug-in : GRM   ---  [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3/tree/main/QGIS_GRM)에서 Zip 다운로드<br/>
-- QGIS plug-in : G2D  ---  [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3/tree/main/QGIS_G2D) 에서 Zip 다운로드<br/>
+- QGIS plug-in : QGRM   ---  [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3/tree/main/QGRM)에서 Zip 다운로드<br/>
+- QGIS plug-in : QG2D  ---  [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3/tree/main/QG2D) 에서 Zip 다운로드<br/>
 - QGIS plug-in : Drainage  ---  [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3/tree/main/QGIS_Drainage) 에서 Zip 다운로드 <br/>
 - QGIS plug-in : Cell editor  --- [**[Link]**](https://github.com/floodmodel/Plugin_repository_QGIS3/tree/main/QGIS_Celleditor) 에서 Zip 다운로드<br/>
 
