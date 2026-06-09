@@ -12,7 +12,7 @@
 * QGIS 오프라인 교육 :  [**[LX 공간정보아카네미]**](https://lxsiedu.or.kr/)
 
 # 3. Plugin 설치
-GRM, G2D, Cell edit, Drainage 플러그인 모두 ZIP이나 저장소 방식으로 플러그인 설치가 가능합니다. <br/>
+QGRM, QG2D, Cell editor, Drainage 플러그인 모두 ZIP이나 저장소 방식으로 플러그인 설치가 가능합니다. <br/>
 
 ## 저장소 방식 설치
 1. QGIS 상단 메뉴에서 [플러그인]-[플러그인 관리 및 설치]-[설정]으로 이동 후 추가 버튼을 누릅니다.
